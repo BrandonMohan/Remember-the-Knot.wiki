@@ -1,5 +1,3 @@
-# Feature List
-
 ### 1.  New account creation, log in/out and guest button
 
 ***
