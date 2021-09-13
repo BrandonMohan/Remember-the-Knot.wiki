@@ -18,7 +18,7 @@
 ***
 * Users can create a new list which will hold tasks
 * Users can click a create new list button to open up a page to submit new list
-* Users should be able to add/delete/modify list (maybe conflicting with list/tasks)
+* Users should be able to add/delete/modify list 
 
 ### 4. List Summary, somewhere on list page or homepage displaying
 
