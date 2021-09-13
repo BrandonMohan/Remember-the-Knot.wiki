@@ -32,7 +32,7 @@
 ***
 
 * Users should be able to search keywords through list and task that belong to them
-* Users should be able to click on results and be redirected to the corresponding page
+* Users should be able to search results and render list of related search results.
 
 
 
