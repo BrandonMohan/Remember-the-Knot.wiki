@@ -13,7 +13,6 @@ Sign Up
   * When I enter invalid data on the sign-up form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
     * So that I can try again without needing to refill forms I entered valid data into.
-
 ***
 Log in
 * Registered and authorized users should be able to log into the website through a login portal.
@@ -23,7 +22,7 @@ Log in
   * When I enter invalid data on the log-in form:
     * Be alerted if password is wrong or if account doesn't exist
     * Have username field stay filled if it is correct
-
+***
 Task Creation
 * Once logged in users should be able to interact with lists
   * As my lists load:
@@ -31,7 +30,6 @@ Task Creation
     * I should be able to generate new lists
   * When I enter invalid data on the list form:
     * Be alerted of invalid characters
-
 ***
 List Creation
 * Once logged in users should be able to interact with lists
@@ -40,7 +38,7 @@ List Creation
     * I should be able to generate new lists
   * When I enter invalid data on the list form:
     * Be alerted of invalid characters
-   
+*** 
 Search Bar
 * Once logged in users should be able search through lists and tasks
   * My searches should be able to:
