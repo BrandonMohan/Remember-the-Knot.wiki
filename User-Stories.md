@@ -14,6 +14,16 @@ Sign Up
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
     * So that I can try again without needing to refill forms I entered valid data into.
 
+***
+Log in
+* Registered and authorized users should be able to log into the website through a login portal.
+  * When I'm on the /login page:
+    * I should be able to see my inputs clearly as I enter my email and password 
+     * So that I can seamlessly access the site's functionality
+  * When I enter invalid data on the log-in form:
+    * Be alerted if password is wrong or if account doesn't exist
+    * Have username field stay filled if it is correct
+
 
 
 
