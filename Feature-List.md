@@ -5,16 +5,14 @@
 * Users can click the demo button to sign into the site
 * Users cannot access the dashboard without signing in
 
-### 2. Task creation, create task button
-
+### 2. Task
 ***
 * Users can create a task while logged in and on a list
 * Users can click a create task button to open up a page to submit task
 * Users should be able to submit task names, and completion time
 * Users should be redirected to the corresponding list page
 
-### 3. List creation, create new list button
-
+### 3. List
 ***
 * Users can create a new list which will hold tasks
 * Users can click a create new list button to open up a page to submit new list
@@ -27,7 +25,7 @@
 * Users should be able to see how many task in the list
 * Users should see how many task completed
 
-### 5. Search, search bar on the homepage
+### 5. Search,
 
 ***
 
