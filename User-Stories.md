@@ -33,7 +33,7 @@ Task Creation
 List Creation
 * Once logged in users should be able to interact with lists
   * As my lists load:
-    * I should be able to see my tasks laid out clearly
+    * I should be able to see my lists laid out clearly
     * I should be able to generate new lists
   * When I enter invalid data on the list form:
     * Be alerted of invalid characters
