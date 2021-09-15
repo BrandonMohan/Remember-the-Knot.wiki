@@ -24,6 +24,33 @@ Log in
     * Be alerted if password is wrong or if account doesn't exist
     * Have username field stay filled if it is correct
 
+Task Creation
+* Once logged in users should be able to interact with lists
+  * As my lists load:
+    * I should be able to see my tasks laid out clearly
+    * I should be able to generate new lists
+  * When I enter invalid data on the list form:
+    * Be alerted of invalid characters
+
+***
+List Creation
+* Once logged in users should be able to interact with lists
+  * As my lists load:
+    * I should be able to see my tasks laid out clearly
+    * I should be able to generate new lists
+  * When I enter invalid data on the list form:
+    * Be alerted of invalid characters
+   
+Search Bar
+* Once logged in users should be able search through lists and tasks
+  * My searches should be able to:
+    * return tasks with related keywords
+    * return lists with related keywords
+  * When I enter invalid data on the search bar:
+    * Be alerted of invalid characters
+
+   
+
 
 
 
