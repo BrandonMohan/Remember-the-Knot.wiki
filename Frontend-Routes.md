@@ -44,3 +44,4 @@ This page displays individual task information.
 * POST /tasks
 * GET /tasks/:id
 * PUT /tasks/:id
+* DELETE /tasks/:id
