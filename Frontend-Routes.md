@@ -38,7 +38,9 @@ This page displays a signup form.
 
 
 
-# <code>/tasks/:id</code>
+# <code>/tasks/</code>
 ***
-This page displays individual task information on the right half side of the screen when a task is selected.
+This page displays individual task information.
+* POST /tasks
 * GET /tasks/:id
+* PUT /tasks/:id
