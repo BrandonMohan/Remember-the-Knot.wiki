@@ -2,7 +2,6 @@ User-Facing Routes
 ***
 
 
-**/**
 ***
 This page will display either the homepage of lists or a login page if the user is not signed in. 
 * GET /
