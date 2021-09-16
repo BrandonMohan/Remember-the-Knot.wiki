@@ -15,4 +15,4 @@ List of features
 List of user stories
 
 ### [Routes](https://github.com/iethan-h/Remember-the-Knot/wiki/Frontend-Routes)
-Routes
+List of Routes
