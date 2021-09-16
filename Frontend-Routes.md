@@ -6,6 +6,10 @@ User-Facing Routes
 This page will display either the homepage of lists or a login page if the user is not signed in. 
 * GET /
 
+# <code>/user-home</code>
+***
+This page will display the homepage of lists if the user is signed in. 
+* GET /user-home
 
 
 # <code>/app/list/:id</code>
