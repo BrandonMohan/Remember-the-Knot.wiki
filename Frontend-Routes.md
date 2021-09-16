@@ -31,7 +31,7 @@ This page displays a signup form.
 
 
 
-# <code>/tasks/</code>
+# <code>/tasks</code>
 ***
 This page displays individual task information.
 * POST /tasks
