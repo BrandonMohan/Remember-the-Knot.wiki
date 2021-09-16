@@ -43,3 +43,13 @@ This page displays individual task information.
 * GET /tasks/:id
 * PUT /tasks/:id
 * DELETE /tasks/:id
+
+
+
+# <code>/search</code>
+***
+These routes are for the search function
+* POST /search
+* GET /search/:query
+
+
