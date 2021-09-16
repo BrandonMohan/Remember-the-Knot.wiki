@@ -9,9 +9,9 @@ This page will display either the homepage of lists or redirects to login page i
 # <code>/list/:id</code>
 ***
 This page displays a list which a logged in user can use to create new lists, create new tasks, and to search through both tasks and links.
-* GET  /list/:id
-* POST /list/:id
-* DELETE /list/:id
+* GET  /lists/:id
+* POST /lists/:id
+* DELETE /lists/:id
 
 
 # <code>/login</code>
@@ -34,10 +34,10 @@ This page displays a signup form.
 # <code>/tasks</code>
 ***
 This page displays individual task information.
-* POST /task
-* GET /task/:id
-* PUT /task/:id
-* DELETE /task/:id
+* POST /tasks
+* GET /tasks/:id
+* PUT /tasks/:id
+* DELETE /tasks/:id
 
 
 
