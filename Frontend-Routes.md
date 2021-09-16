@@ -14,11 +14,6 @@ This page displays a list which a logged in user can use to create new lists, cr
 * DELETE /list/:id
 
 
-# <code>/app/inbox/:date</code>
-***
-This page will generate a list of tasks based off of due dates and insert them into your inbox.
-* GET  /app/inbox/:date
-
 # <code>/login</code>
 ***
 This page displays a log in form
