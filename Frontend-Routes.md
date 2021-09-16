@@ -28,3 +28,8 @@ This page displays a log in form
 This page displays a signup form.
 * GET /signup
 * POST /signup
+
+/tasks/:id
+***
+This page displays on the right half side of the screen when a task is selected.
+* GET /tasks/:id
