@@ -9,22 +9,22 @@
 ### 2. Task
 ***
 * Users can create a task while logged in and on a list
-* Users can click a create task button to open up a page to submit task
-* Users should be able to submit task names, and completion time
-* Users should be redirected to the corresponding list page
+* Users should be able to submit tasks with a name
 * Users can edit their tasks
+* Users can delete their tasks
+
 ### 3. List
 ***
-* Users can create a new list which will hold tasks
-* Users can click a create new list button to open up a page to submit new list
-* Users should be able to add/delete/modify list 
+* Users can create a new list
+* Users can update list information
+* Users can delete lists 
 
 ### 4. List Summary, somewhere on list page or homepage displaying
 
 ***
-* Users should be able to see total time for a list
-* Users should be able to see how many task in the list
-* Users should see how many task completed
+* Users should be able to see the total time for a list
+* Users should be able to see how many tasks are in the list
+* Users should see how many tasks are completed
 
 ### 5. Search,
 
