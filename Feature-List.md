@@ -4,6 +4,7 @@
 * Users can create an account, sign into an account, and log out of their account.
 * Users can click the demo button to sign into the site
 * Users cannot access the dashboard without signing in
+* Users can delete their accounts
 
 ### 2. Task
 ***
