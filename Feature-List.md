@@ -11,7 +11,7 @@
 * Users can click a create task button to open up a page to submit task
 * Users should be able to submit task names, and completion time
 * Users should be redirected to the corresponding list page
-
+* Users can edit their tasks
 ### 3. List
 ***
 * Users can create a new list which will hold tasks
