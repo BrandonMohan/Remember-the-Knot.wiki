@@ -8,7 +8,8 @@ Sign Up
   * When I'm on the /signup page:
     * I would like to be able to enter my first name, last name, email, username, and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
-     * So that I can seamlessly access the site's functionality
+    * So that I can seamlessly access the site's functionality
+    * I would like the option to be able to edit my profile after creation such as password change or email.
   * When I enter invalid data on the sign-up form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
     * So that I can try again without needing to refill forms I entered valid data into.
@@ -17,18 +18,21 @@ Log in
 * Registered and authorized users should be able to log into the website through a login portal.
   * When I'm on the /login page:
     * I should be able to see my inputs clearly as I enter my email and password 
-     * So that I can seamlessly access the site's functionality
+    * So that I can seamlessly access the site's functionality
+    * I would like to have the option to keep me logged even if I close my browser
   * When I enter invalid data on the log-in form:
-    * Be alerted if password is wrong or if account doesn't exist
+    * Be alerted if the password is wrong or if the account doesn't exist
     * Have username field stay filled if it is correct
 ***
 Task Creation
 * Once logged in users should be able to interact with lists
   * As my lists load:
     * I should be able to see my tasks laid out clearly
-    * I should be able to generate new lists
+    * I should be able to generate new tasks on existing lists
+    * I should see tasks that are expiring soon
   * When I enter invalid data on the list form:
-    * Be alerted of invalid characters
+    * Be alerted of invalid input fields
+    * Be Given instructions on correcting it
 ***
 List Creation
 * Once logged in users should be able to interact with lists
@@ -37,12 +41,15 @@ List Creation
     * I should be able to generate new lists
   * When I enter invalid data on the list form:
     * Be alerted of invalid characters
+    * Be Given instructions on correcting it
 *** 
 Search Bar
-* Once logged in users should be able search through lists and tasks
+* Once logged in users should be able to search through lists and tasks
   * My searches should be able to:
     * return tasks with related keywords
     * return lists with related keywords
+    * return results with filters
+    * return nothing if none exist and ask if I would like to create one.
   * When I enter invalid data on the search bar:
     * Be alerted of invalid characters
 
