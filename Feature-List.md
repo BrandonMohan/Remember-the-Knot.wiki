@@ -9,7 +9,7 @@
 ### 2. Task
 ***
 * Users can create a task while logged in and on a list
-* Users should be able to submit tasks with a name
+* Users should be able to submit tasks
 * Users can edit their tasks
 * Users can delete their tasks
 
