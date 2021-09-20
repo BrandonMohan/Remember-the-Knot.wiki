@@ -30,6 +30,8 @@ Task
     * I should be able to see my tasks laid out clearly
     * I should be able to generate new tasks on existing lists
     * I should see tasks that are expiring soon
+    * I should be able to edit and adjust my tasks
+    * I should be able to delete or complete tasks
   * When I enter invalid data on the list form:
     * Be alerted of invalid input fields
     * Be Given instructions on correcting it
@@ -39,6 +41,8 @@ List
   * As my lists load:
     * I should be able to see my lists laid out clearly
     * I should be able to generate new lists
+    * I should be able to edit all aspects of my list
+    * I should be able to complete or delete my list
   * When I enter invalid data on the list form:
     * Be alerted of invalid characters
     * Be Given instructions on correcting it
