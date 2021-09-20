@@ -26,23 +26,24 @@ Log in
 ***
 Task 
 * Once logged in users should be able to interact with tasks
-  * As my lists load:
-    * I should be able to see my tasks in a list
-    * I should be able to generate new tasks
-    * I should see when tasks are due
-    * I should be able to edit and adjust my tasks
-    * I should be able to delete or complete tasks
+  * In a list:
+    * I want to be able to see all my tasks in a list
+    * I want to be able to add new tasks to a list
+    * I want to be able to see when my tasks are due or expire
+    * I should be able to edit and adjust my tasks accordingly to my preferences
+    * I should be able to delete or complete tasks as I desire.
   * When I enter invalid data on the list form:
     * Be alerted of invalid input fields
     * Be Given instructions on correcting it
 ***
 List 
 * Once logged in users should be able to interact with lists
-  * As my lists load:
-    * I should be able to see my lists laid out clearly
-    * I should be able to generate new lists
-    * I should be able to edit all aspects of my list
-    * I should be able to complete or delete my list
+  * On the homepage:
+    * I want to see every list I've made laid out on the homescreen
+    * I want to be able to add a new list.
+    * If I select a list I want to be able to edit the list.
+    * I want to be able to delete or complete a list
+    * I want statistics on my lists for a quick overview. (list summary)
   * When I enter invalid data on the list form:
     * Be alerted of invalid characters
     * Be Given instructions on correcting it
