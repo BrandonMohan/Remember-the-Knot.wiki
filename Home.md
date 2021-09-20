@@ -12,6 +12,6 @@ List of user stories
 ### [Routes](https://github.com/iethan-h/Remember-the-Knot/wiki/Frontend-Routes)
 List of Front end Routes
 ***
-### [API Documentation](https://github.com/iethan-h/Remember-the-Knot/wiki/Frontend-Routes)
+### [API Documentation](https://github.com/iethan-h/Remember-the-Knot/wiki/API-Documentation)
 List of Api routes
 ***
