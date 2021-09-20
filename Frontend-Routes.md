@@ -5,7 +5,7 @@ User-Facing Routes
 ***
 This page will display either the homepage of lists or redirects to login page if the user is not signed in. 
 * GET /
-# <code>/lists/:id</code>
+# <code>/lists</code>
 ***
 This page displays a list which a logged in user can use to create new lists, create new tasks, and to search through both tasks and links.
 * GET  /lists
