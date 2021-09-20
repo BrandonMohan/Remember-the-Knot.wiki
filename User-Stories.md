@@ -25,11 +25,11 @@ Log in
     * Have username field stay filled if it is correct
 ***
 Task 
-* Once logged in users should be able to interact with lists
+* Once logged in users should be able to interact with tasks
   * As my lists load:
-    * I should be able to see my tasks laid out clearly
-    * I should be able to generate new tasks on existing lists
-    * I should see tasks that are expiring soon
+    * I should be able to see my tasks in a list
+    * I should be able to generate new tasks
+    * I should see when tasks are due
     * I should be able to edit and adjust my tasks
     * I should be able to delete or complete tasks
   * When I enter invalid data on the list form:
