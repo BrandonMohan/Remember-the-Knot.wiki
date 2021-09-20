@@ -8,7 +8,7 @@ This page will display either the homepage of lists or redirects to login page i
 # <code>/lists/:id</code>
 ***
 This page displays a list which a logged in user can use to create new lists, create new tasks, and to search through both tasks and links.
-* GET  /lists/:id
+* GET  /lists
 # <code>/login</code>
 ***
 This page displays a log in form
