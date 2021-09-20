@@ -24,7 +24,7 @@ Log in
     * Be alerted if the password is wrong or if the account doesn't exist
     * Have username field stay filled if it is correct
 ***
-Task Creation
+Task 
 * Once logged in users should be able to interact with lists
   * As my lists load:
     * I should be able to see my tasks laid out clearly
@@ -34,7 +34,7 @@ Task Creation
     * Be alerted of invalid input fields
     * Be Given instructions on correcting it
 ***
-List Creation
+List 
 * Once logged in users should be able to interact with lists
   * As my lists load:
     * I should be able to see my lists laid out clearly
