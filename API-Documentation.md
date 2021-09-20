@@ -3,16 +3,16 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Lists
 A logged in user may edit, submit, and delete lists
-* PUT/lists/:id
-* POST /lists/:id
-* DELETE /lists/:id
+* <code>PUT/lists/:id</code>
+* <code>POST /lists/:id</code>
+* <code>DELETE /lists/:id</code>
 
 ## Tasks
 A logged in user may edit, submit, and delete tasks
-* PUT/tasks/:id
-* POST /tasks/:id
-* DELETE /tasks/:id
+* <code>PUT/tasks/:id/</code>
+* <code>POST /tasks/:id/</code>
+* <code>DELETE /tasks/:id/</code>
 
 ## Searches
 A logged in user may submit a search requests on tasks 
-* POST/searches/
+* <code>POST/searches/</code>
