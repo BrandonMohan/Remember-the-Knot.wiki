@@ -30,8 +30,8 @@
 
 ***
 
-* Users should be able to search keywords through list and task that belong to them
-* Users should be able to search results and render list of related search results.
+* Users should be able to search keywords through available listings
+
 
 
 
